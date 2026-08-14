@@ -1,102 +1,3 @@
-
-Claude가 응답을 완료했습니다
-자, 시작해볼까요! 아티팩트 카테고리를 선택하거나 처음부터 아이디어를 구축해보세요.
-
-
-앱 및 웹사이트
-
-문서 및 템플릿
-
-게임
-
-생산성 도구
-
-창작 프로젝트
-
-퀴즈 또는 설문조사
-
-처음부터 시작하기
-
-6개 파일 수정됨, 명령 2개 실행함, 파일 조회함 · 2 노트
-6개 파일 수정됨, 명령 2개 실행함, 파일 조회함 · 2 노트
-반영했어요:
-
-맨 상단 리본 제거 — 이제 카드가 흰색 배경에서 바로 로고로 시작해요
-"개인과 조직의 성장과 성공을 지원합니다." 문구를 [연락처 저장하기] 버튼 바로 위로 옮겼어요 (코발트블루 강조 텍스트로)
-
-Hanjoo card
-코드 · HTML 
-
-18초 동안 생각함
-18초 동안 생각함
-카톡 인앱 브라우저는 보안 정책상 파일 다운로드(Blob) 자체를 막는 경우가 많아서, 대부분 "외부 브라우저로 열기"로 우회하는 방식을 씁니다. 최신 방법을 확인해볼게요.
-
-
-웹 검색됨
-웹 검색됨
-카톡 인앱 브라우저는 보안 정책상 파일 다운로드(Blob)를 막아서 생기는 문제예요. 카카오가 공식적으로 제공하는 kakaotalk://web/openExternal 스킴을 이용하면, 카톡 브라우저에서 버튼을 눌렀을 때 자동으로 기본 브라우저(사파리/크롬)로 열리게 만들 수 있어요 — 그러면 그 다음엔 정상적으로 저장이 됩니다.
-
-
-명령 2개 실행함, 2개 파일 수정됨, 파일 조회함 · 1 노트
-명령 2개 실행함, 2개 파일 수정됨, 파일 조회함 · 1 노트
-원인과 수정 내용을 정리해드릴게요.
-
-원인: 카카오톡 인앱 브라우저는 보안 정책상 파일 다운로드(Blob) 자체를 차단해요. 그래서 다른 브라우저에서는 되는데 카톡 안에서만 안 되는 거예요.
-
-수정: 카카오톡 브라우저를 자동으로 감지해서, [연락처 저장하기]를 누르면 카카오가 공식 제공하는 스킴(kakaotalk://web/openExternal)으로 기본 브라우저(사파리/크롬)를 자동으로 열어주도록 했어요. 외부 브라우저에서 열리면 그 안에서 다시 버튼을 누르면 정상적으로 vCard가 저장됩니다.
-
-카톡 브라우저로 들어왔을 때는 버튼 아래 "카카오톡 브라우저에서는 저장이 제한되어 있어요..." 라는 안내 문구도 자동으로 나타나서 사용자가 왜 그런지 헷갈리지 않도록 했어요.
-
-한 가지 참고: 이 방식은 카카오가 공식 지원하는 스킴이라 안드로이드/아이폰 모두에서 대체로 잘 작동하지만, 카톡 앱 버전에 따라 미세한 차이가 있을 수 있어요. 실제 카톡으로 링크를 보내서 한번 테스트해보시면 좋을 것 같아요.
-
-
-Hanjoo card
-코드 · HTML 
-좋아.
-내 개인 글모음 [코칭공학자 이한주의 브런치](https://brunch.co.kr/@hannjoo) https://brunch.co.kr/@hannjoo 도 넣고 싶은데 어디 어떻게 넣으면 좋을까?
-
-
-7초 동안 생각함
-7초 동안 생각함
-브런치는 "저장할 연락처 정보"라기보다 클릭해서 바로 들어가볼 콘텐츠라서, 저장 버튼 아래 보조 버튼으로 넣는 게 자연스러울 것 같아요. 그렇게 넣어볼게요.
-
-
-명령 3개 실행함, 2개의 파일 조회함, 2개 파일 수정됨 · 1 노트
-명령 3개 실행함, 2개의 파일 조회함, 2개 파일 수정됨 · 1 노트
-[연락처 저장하기] 버튼 바로 아래에 "✍️ 브런치에서 글 보기" 보조 버튼을 추가했어요. 누르면 새 탭에서 브런치 페이지로 바로 연결됩니다. 다른 위치나 스타일(예: 연락처 정보 안에 링크 형태로)로 바꾸고 싶으시면 말씀해주세요.
-
-
-Hanjoo card
-코드 · HTML 
-브런치에서 코칭공학자의 글 보기 로 바꿔줘.
-연락처 저장하기 는 맨 밑으로 위치 이동
-
-파일 수정됨, 명령 실행함, 파일 읽음
-파일 수정됨, 명령 실행함, 파일 읽음
-"브런치에서 코칭공학자의 글 보기"로 문구 변경
-버튼 순서를 브런치 → 연락처 저장하기 순으로 바꿔서, 저장하기 버튼이 맨 아래 오도록 이동
-
-Hanjoo card
-코드 · HTML 
-서울특별시 서초구.... 위 줄 여백을  그 위와 같이 좁혀줘.
-
-
-명령 실행함, 파일 조회함, 파일 수정됨
-명령 실행함, 파일 조회함, 파일 수정됨
-주소 줄 위 여백을 위쪽 연락처 줄들 간격과 비슷하게 좁혔어요.
-
-
-Hanjoo card
-코드 · HTML 
-
-
-
-
-
-Claude는 AI이며 실수할 수 있습니다. 응답을 다시 한번 확인해 주세요.
-
-
-Hanjoo card · HTML
 <!DOCTYPE html>
 <html lang="ko">
 <head>
@@ -118,13 +19,13 @@ Hanjoo card · HTML
     --bg-tint:#EAF0FD;
     --line:#E6EAF3;
   }
- 
+
   *{ box-sizing:border-box; margin:0; padding:0; }
   html{ scroll-behavior:smooth; }
   @media (prefers-reduced-motion: reduce){
     *{ animation-duration:0.01ms !important; transition-duration:0.01ms !important; scroll-behavior:auto !important; }
   }
- 
+
   body{
     font-family:'Noto Sans KR', sans-serif;
     color:var(--ink);
@@ -132,11 +33,11 @@ Hanjoo card · HTML
     -webkit-font-smoothing:antialiased;
     padding:32px 14px;
   }
- 
+
   a{ color:inherit; text-decoration:none; }
   .mono{ font-family:'IBM Plex Mono', monospace; letter-spacing:0.05em; }
   button{ font-family:inherit; border:none; cursor:pointer; }
- 
+
   .phone{
     max-width:400px;
     margin:0 auto;
@@ -151,7 +52,7 @@ Hanjoo card · HTML
     from{ opacity:0; transform:translateY(16px); }
     to{ opacity:1; transform:translateY(0); }
   }
- 
+
   /* ---------- 로고 ---------- */
   .logo-wrap{
     display:flex;
@@ -159,7 +60,7 @@ Hanjoo card · HTML
     padding:36px 20px 20px;
   }
   .logo-wrap img{ height:36px; width:auto; }
- 
+
   /* ---------- 인물 사진 (전체, 자르지 않음) ---------- */
   .portrait-wrap{
     padding:4px 28px 4px;
@@ -173,7 +74,7 @@ Hanjoo card · HTML
     display:block;
     border-radius:14px;
   }
- 
+
   /* ---------- 이름 카드 ---------- */
   .id-card{
     margin:24px 22px 0;
@@ -181,7 +82,7 @@ Hanjoo card · HTML
     border-radius:16px;
     padding:24px 24px 22px;
   }
- 
+
   .name-row{
     display:flex;
     align-items:baseline;
@@ -199,7 +100,7 @@ Hanjoo card · HTML
     font-weight:700;
     color:var(--cobalt-deep);
   }
- 
+
   .eng-name{
     font-family:'IBM Plex Mono', monospace;
     font-size:12px;
@@ -207,7 +108,7 @@ Hanjoo card · HTML
     letter-spacing:0.03em;
     margin-bottom:10px;
   }
- 
+
   .creds{
     font-size:12.5px;
     font-weight:600;
@@ -215,7 +116,7 @@ Hanjoo card · HTML
     margin-bottom:10px;
     letter-spacing:0.01em;
   }
- 
+
   .org{
     font-size:13.5px;
     font-weight:700;
@@ -223,7 +124,7 @@ Hanjoo card · HTML
     color:var(--ink);
     margin-bottom:16px;
   }
- 
+
   .id-card .cline{
     display:flex;
     flex-wrap:wrap;
@@ -241,7 +142,7 @@ Hanjoo card · HTML
   }
   .id-card .cline .v{ font-weight:700; color:var(--ink); }
   .id-card .cline .sep{ color:var(--ink-soft); font-weight:400; }
- 
+
   .address{
     margin-top:2px;
     padding-top:8px;
@@ -250,7 +151,7 @@ Hanjoo card · HTML
     color:var(--ink-soft);
     line-height:1.55;
   }
- 
+
   .tagline{
     text-align:center;
     font-size:13px;
@@ -258,7 +159,7 @@ Hanjoo card · HTML
     color:var(--cobalt-deep);
     padding:22px 26px 0;
   }
- 
+
   /* ---------- 버튼 ---------- */
   .btn-stack{
     padding:20px 22px 0;
@@ -284,14 +185,14 @@ Hanjoo card · HTML
     box-shadow:0 14px 26px -10px rgba(11,46,122,0.55);
   }
   .btn-primary:hover{ transform:translateY(-2px); }
- 
+
   .btn-outline{
     border:1.4px solid var(--line);
     color:var(--ink);
     background:#fff;
   }
   .btn-outline:hover{ border-color:var(--cobalt-bright); color:var(--cobalt-deep); transform:translateY(-2px); }
- 
+
   .kakao-hint{
     display:none;
     text-align:center;
@@ -301,7 +202,7 @@ Hanjoo card · HTML
     margin-top:10px;
     padding:0 6px;
   }
- 
+
   a:focus-visible, button:focus-visible{
     outline:2px solid var(--cobalt-bright);
     outline-offset:2px;
@@ -309,17 +210,17 @@ Hanjoo card · HTML
 </style>
 </head>
 <body>
- 
+
 <div class="phone">
- 
+
   <div class="logo-wrap">
     <img src="logo.png" alt="코칭경영원">
   </div>
- 
+
   <div class="portrait-wrap">
     <img src="portrait-full.jpg" alt="이한주">
   </div>
- 
+
   <div class="id-card">
     <div class="name-row">
       <h1>이한주</h1>
@@ -328,7 +229,7 @@ Hanjoo card · HTML
     <div class="eng-name">Hannjoo Honest Lee</div>
     <div class="creds">Ph.D. / PCC / KSC / 갤럽강점코치</div>
     <div class="org">㈜코칭경영원</div>
- 
+
     <div class="cline">
       <span class="k">M</span><a href="tel:01080015991" class="v">010-8001-5991</a>
       <span class="sep">/</span>
@@ -340,27 +241,27 @@ Hanjoo card · HTML
     <div class="cline">
       <span class="k">H</span><a href="https://www.coachingi.com" class="v" target="_blank" rel="noopener">www.coachingi.com</a>
     </div>
- 
+
     <div class="address">서울특별시 서초구 서초중앙로 24길 19 나라빌딩 2F</div>
   </div>
- 
+
   <div class="tagline">개인과 조직의 성장과 성공을 지원합니다.</div>
- 
+
   <div class="btn-stack">
     <a href="https://brunch.co.kr/@hannjoo" class="btn btn-outline" target="_blank" rel="noopener">✍️ 브런치에서 코칭공학자의 글 보기</a>
     <button class="btn btn-primary" onclick="saveContact()">연락처 저장하기</button>
     <div class="kakao-hint" id="kakaoHint">카카오톡 브라우저에서는 저장이 제한되어 있어요.<br>버튼을 누르면 기본 브라우저로 자동 연결됩니다.</div>
   </div>
- 
+
 </div>
- 
+
 <script>
 const isKakao = /KAKAOTALK/i.test(navigator.userAgent);
- 
+
 if (isKakao) {
   document.getElementById("kakaoHint").style.display = "block";
 }
- 
+
 function saveContact(){
   // 카카오톡 인앱 브라우저는 파일 다운로드를 막아두어서,
   // 카카오 공식 스킴으로 기본 브라우저를 열어 그 안에서 저장하게 합니다.
@@ -368,7 +269,7 @@ function saveContact(){
     location.href = "kakaotalk://web/openExternal?url=" + encodeURIComponent(location.href);
     return;
   }
- 
+
   const vcard = [
     "BEGIN:VCARD",
     "VERSION:3.0",
@@ -395,7 +296,6 @@ function saveContact(){
   URL.revokeObjectURL(url);
 }
 </script>
- 
+
 </body>
 </html>
- 
