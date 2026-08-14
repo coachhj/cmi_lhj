@@ -203,6 +203,26 @@
     padding:0 6px;
   }
 
+  .book-section{
+    margin-top:30px;
+    padding:26px 26px 4px;
+    border-top:1px solid var(--line);
+    text-align:center;
+  }
+  .book-label{
+    font-size:11px;
+    font-weight:600;
+    color:var(--cobalt-bright);
+    margin-bottom:14px;
+  }
+  .book-cover{
+    width:100%;
+    max-width:280px;
+    height:auto;
+    border-radius:10px;
+    box-shadow:0 14px 30px -14px rgba(11,46,122,0.35);
+  }
+
   a:focus-visible, button:focus-visible{
     outline:2px solid var(--cobalt-bright);
     outline-offset:2px;
@@ -251,6 +271,11 @@
     <a href="https://brunch.co.kr/@hannjoo" class="btn btn-outline" target="_blank" rel="noopener">✍️ 브런치에서 코칭공학자의 글 보기</a>
     <button class="btn btn-primary" onclick="saveContact()">연락처 저장하기</button>
     <div class="kakao-hint" id="kakaoHint">카카오톡 브라우저에서는 저장이 제한되어 있어요.<br>버튼을 누르면 기본 브라우저로 자동 연결됩니다.</div>
+  </div>
+
+  <div class="book-section">
+    <div class="book-label mono">BOOK</div>
+    <img src="book-cover.jpg" alt="이토록 멋진 코칭 - 이한주 지음" class="book-cover">
   </div>
 
 </div>
