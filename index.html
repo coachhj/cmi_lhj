@@ -186,6 +186,16 @@
   }
   .btn-primary:hover{ transform:translateY(-2px); }
 
+  .kakao-hint{
+    display:none;
+    text-align:center;
+    font-size:11.5px;
+    color:var(--ink-soft);
+    line-height:1.6;
+    margin-top:10px;
+    padding:0 6px;
+  }
+
   a:focus-visible, button:focus-visible{
     outline:2px solid var(--cobalt-bright);
     outline-offset:2px;
@@ -232,12 +242,26 @@
 
   <div class="btn-stack">
     <button class="btn btn-primary" onclick="saveContact()">연락처 저장하기</button>
+    <div class="kakao-hint" id="kakaoHint">카카오톡 브라우저에서는 저장이 제한되어 있어요.<br>버튼을 누르면 기본 브라우저로 자동 연결됩니다.</div>
   </div>
 
 </div>
 
 <script>
+const isKakao = /KAKAOTALK/i.test(navigator.userAgent);
+
+if (isKakao) {
+  document.getElementById("kakaoHint").style.display = "block";
+}
+
 function saveContact(){
+  // 카카오톡 인앱 브라우저는 파일 다운로드를 막아두어서,
+  // 카카오 공식 스킴으로 기본 브라우저를 열어 그 안에서 저장하게 합니다.
+  if (isKakao) {
+    location.href = "kakaotalk://web/openExternal?url=" + encodeURIComponent(location.href);
+    return;
+  }
+
   const vcard = [
     "BEGIN:VCARD",
     "VERSION:3.0",
