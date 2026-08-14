@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>이한주 | 파트너 코치 · 코칭경영원</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700;900&family=Noto+Sans+KR:wght@400;500;700;900&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --white:#ffffff;
+    --cobalt-deep:#0B2E7A;
+    --cobalt:#0047AB;
+    --cobalt-bright:#2F6FED;
+    --ink:#14171F;
+    --ink-soft:#5B6273;
+    --bg-page:#EEF1F8;
+    --bg-tint:#EAF0FD;
+    --line:#E6EAF3;
+  }
+
+  *{ box-sizing:border-box; margin:0; padding:0; }
+  html{ scroll-behavior:smooth; }
+  @media (prefers-reduced-motion: reduce){
+    *{ animation-duration:0.01ms !important; transition-duration:0.01ms !important; scroll-behavior:auto !important; }
+  }
+
+  body{
+    font-family:'Noto Sans KR', sans-serif;
+    color:var(--ink);
+    background:var(--bg-page);
+    -webkit-font-smoothing:antialiased;
+    padding:32px 14px;
+  }
+
+  a{ color:inherit; text-decoration:none; }
+  .mono{ font-family:'IBM Plex Mono', monospace; letter-spacing:0.05em; }
+  button{ font-family:inherit; border:none; cursor:pointer; }
+
+  .phone{
+    max-width:400px;
+    margin:0 auto;
+    background:var(--white);
+    border-radius:26px;
+    overflow:hidden;
+    box-shadow:0 40px 80px -30px rgba(11,46,122,0.35), 0 1px 2px rgba(11,46,122,0.06);
+    animation:rise 0.7s cubic-bezier(.2,.9,.25,1) both;
+    padding-bottom:30px;
+  }
+  @keyframes rise{
+    from{ opacity:0; transform:translateY(16px); }
+    to{ opacity:1; transform:translateY(0); }
+  }
+
+  /* ---------- 로고 ---------- */
+  .logo-wrap{
+    display:flex;
+    justify-content:center;
+    padding:36px 20px 20px;
+  }
+  .logo-wrap img{ height:36px; width:auto; }
+
+  /* ---------- 인물 사진 (전체, 자르지 않음) ---------- */
+  .portrait-wrap{
+    padding:4px 28px 4px;
+    display:flex;
+    justify-content:center;
+  }
+  .portrait-wrap img{
+    width:100%;
+    max-width:196px;
+    height:auto;
+    display:block;
+    border-radius:14px;
+  }
+
+  /* ---------- 이름 카드 ---------- */
+  .id-card{
+    margin:24px 22px 0;
+    background:var(--bg-tint);
+    border-radius:16px;
+    padding:24px 24px 22px;
+  }
+
+  .name-row{
+    display:flex;
+    align-items:baseline;
+    gap:10px;
+    flex-wrap:wrap;
+    margin-bottom:5px;
+  }
+  .name-row h1{
+    font-family:'Noto Sans KR', sans-serif;
+    font-size:23px;
+    font-weight:900;
+  }
+  .name-row .title-inline{
+    font-size:14px;
+    font-weight:700;
+    color:var(--cobalt-deep);
+  }
+
+  .eng-name{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:12px;
+    color:var(--ink-soft);
+    letter-spacing:0.03em;
+    margin-bottom:10px;
+  }
+
+  .creds{
+    font-size:12.5px;
+    font-weight:600;
+    color:var(--cobalt);
+    margin-bottom:10px;
+    letter-spacing:0.01em;
+  }
+
+  .org{
+    font-size:13.5px;
+    font-weight:700;
+    letter-spacing:0.12em;
+    color:var(--ink);
+    margin-bottom:16px;
+  }
+
+  .id-card .cline{
+    display:flex;
+    flex-wrap:wrap;
+    gap:6px 10px;
+    font-size:13.5px;
+    margin-bottom:6px;
+    align-items:baseline;
+  }
+  .id-card .cline .k{
+    font-family:'IBM Plex Mono', monospace;
+    font-weight:700;
+    color:var(--cobalt-bright);
+    width:14px;
+    flex-shrink:0;
+  }
+  .id-card .cline .v{ font-weight:700; color:var(--ink); }
+  .id-card .cline .sep{ color:var(--ink-soft); font-weight:400; }
+
+  .address{
+    margin-top:12px;
+    padding-top:12px;
+    border-top:1px solid var(--line);
+    font-size:12px;
+    color:var(--ink-soft);
+    line-height:1.55;
+  }
+
+  .tagline{
+    text-align:center;
+    font-size:13px;
+    font-weight:600;
+    color:var(--cobalt-deep);
+    padding:22px 26px 0;
+  }
+
+  /* ---------- 버튼 ---------- */
+  .btn-stack{
+    padding:20px 22px 0;
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+  }
+  .btn{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+    padding:15px 16px;
+    border-radius:12px;
+    font-size:14.5px;
+    font-weight:700;
+    transition:transform 0.18s ease, box-shadow 0.18s ease;
+    width:100%;
+  }
+  .btn-primary{
+    background:linear-gradient(135deg, var(--cobalt-bright), var(--cobalt-deep));
+    color:#fff;
+    box-shadow:0 14px 26px -10px rgba(11,46,122,0.55);
+  }
+  .btn-primary:hover{ transform:translateY(-2px); }
+
+  a:focus-visible, button:focus-visible{
+    outline:2px solid var(--cobalt-bright);
+    outline-offset:2px;
+  }
+</style>
+</head>
+<body>
+
+<div class="phone">
+
+  <div class="logo-wrap">
+    <img src="logo.png" alt="코칭경영원">
+  </div>
+
+  <div class="portrait-wrap">
+    <img src="portrait-full.jpg" alt="이한주">
+  </div>
+
+  <div class="id-card">
+    <div class="name-row">
+      <h1>이한주</h1>
+      <span class="title-inline">파트너 코치</span>
+    </div>
+    <div class="eng-name">Hannjoo Honest Lee</div>
+    <div class="creds">Ph.D. / PCC / KSC / 갤럽강점코치</div>
+    <div class="org">㈜코칭경영원</div>
+
+    <div class="cline">
+      <span class="k">M</span><a href="tel:01080015991" class="v">010-8001-5991</a>
+      <span class="sep">/</span>
+      <span class="k">T</span><a href="tel:0225401655" class="v">02-540-1655</a>
+    </div>
+    <div class="cline">
+      <span class="k">E</span><a href="mailto:hannjoo@gmail.com" class="v">hannjoo@gmail.com</a>
+    </div>
+    <div class="cline">
+      <span class="k">H</span><a href="https://www.coachingi.com" class="v" target="_blank" rel="noopener">www.coachingi.com</a>
+    </div>
+
+    <div class="address">서울특별시 서초구 서초중앙로 24길 19 나라빌딩 2F</div>
+  </div>
+
+  <div class="tagline">개인과 조직의 성장과 성공을 지원합니다.</div>
+
+  <div class="btn-stack">
+    <button class="btn btn-primary" onclick="saveContact()">연락처 저장하기</button>
+  </div>
+
+</div>
+
+<script>
+function saveContact(){
+  const vcard = [
+    "BEGIN:VCARD",
+    "VERSION:3.0",
+    "N:이;한주;;;",
+    "FN:이한주",
+    "NICKNAME:Hannjoo Honest Lee",
+    "ORG:㈜ 코칭경영원",
+    "TITLE:파트너 코치",
+    "TEL;TYPE=CELL:010-8001-5991",
+    "TEL;TYPE=WORK,VOICE:02-540-1655",
+    "EMAIL:hannjoo@gmail.com",
+    "URL:http://www.coachingi.com",
+    "ADR;TYPE=WORK:;;서울특별시 서초구 서초중앙로 24길 19 나라빌딩 2F;;;;",
+    "END:VCARD"
+  ].join("\r\n");
+  const blob = new Blob([vcard], { type: "text/vcard;charset=utf-8" });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = "이한주.vcf";
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  URL.revokeObjectURL(url);
+}
+</script>
+
+</body>
+</html>
